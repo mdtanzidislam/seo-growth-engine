@@ -1,0 +1,21 @@
+{
+ "source": "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
+ "checked": "2026-12-27",
+ "note": "Dates are US/Pacific. The December 2026 core update was pre-announced on 24 November; its rollout dates come from trade press.",
+ "updates": [
+  ["March 2025 core update", "2025-03-13", "2025-03-27"],
+  ["June 2025 core update", "2025-06-30", "2025-07-17"],
+  ["August 2025 spam update", "2025-08-26", "2025-09-22"],
+  ["December 2025 core update", "2025-12-11", "2025-12-29"],
+  ["February 2026 Discover update", "2026-02-05", "2026-02-27"],
+  ["March 2026 spam update", "2026-03-24", "2026-03-25"],
+  ["March 2026 core update", "2026-03-27", "2026-04-08"],
+  ["May 2026 core update", "2026-05-21", "2026-06-02"],
+  ["June 2026 spam update", "2026-06-24", "2026-06-26"],
+  ["August 2026 spam update", "2026-08-18", "2026-08-21"],
+  ["September 2026 spam update", "2026-09-24", "2026-10-08"],
+  ["November 2026 core update", "2026-11-10", "2026-11-24"],
+  ["December 2026 core update", "2026-12-02", "2026-12-18"],
+  ["December 2026 spam update", "2026-12-08", "2026-12-09"]
+ ]
+}
