@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+findings/
+seo-findings/
+seo-ledger.jsonl
+*.csv
