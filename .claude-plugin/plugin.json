@@ -1,0 +1,10 @@
+{
+  "name": "seo-growth-engine",
+  "version": "0.9.0",
+  "description": "Find out why your clicks dropped, and check whether the fix worked. Reads Search Console, GA4 and Bing.",
+  "author": { "name": "Tanzid Al Tuhin", "url": "https://tanzidaltuhin.com" },
+  "homepage": "https://github.com/mdtanzidislam/seo-growth-engine",
+  "repository": "https://github.com/mdtanzidislam/seo-growth-engine",
+  "license": "MIT",
+  "keywords": ["seo", "search-console", "technical-seo", "content", "ai-search", "agent-skill"]
+}
