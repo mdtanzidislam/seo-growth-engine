@@ -1,0 +1,11 @@
+{
+  "name": "tanzid-seo",
+  "owner": { "name": "Tanzid Al Tuhin", "url": "https://tanzidaltuhin.com" },
+  "plugins": [
+    {
+      "name": "seo-growth-engine",
+      "source": "./",
+      "description": "Find out why your clicks dropped, and check whether the fix worked. Reads Search Console, GA4 and Bing."
+    }
+  ]
+}
